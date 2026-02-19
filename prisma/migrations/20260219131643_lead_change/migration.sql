@@ -1,0 +1,6 @@
+-- AlterTable
+ALTER TABLE "Lead" ADD COLUMN "intent" TEXT;
+ALTER TABLE "Lead" ADD COLUMN "reply_draft" TEXT;
+ALTER TABLE "Lead" ADD COLUMN "score" INTEGER;
+ALTER TABLE "Lead" ADD COLUMN "sumarry" TEXT;
+ALTER TABLE "Lead" ADD COLUMN "tags" TEXT;
