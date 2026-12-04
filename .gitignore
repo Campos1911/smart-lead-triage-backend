@@ -54,3 +54,10 @@ pids
 
 # Diagnostic reports (https://nodejs.org/api/report.html)
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Local SQLite database (generated at runtime)
+*.db
+*.db-journal
+
+# Prisma Client generated locally (prisma generate)
+/generated/prisma/
