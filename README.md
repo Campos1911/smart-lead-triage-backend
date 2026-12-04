@@ -34,8 +34,8 @@ O projeto utiliza um fluxo síncrono otimizado para validação de conceito (PoC
 1. **Clone o repositório:**
 
 ```bash
-git clone https://github.com/Campos1911/smartLeadTriage.git
-
+git clone https://github.com/Campos1911/smart-lead-triage-backend.git
+cd smart-lead-triage-backend
 ```
 
 2. **Configure as variáveis (.env):**
@@ -56,6 +56,10 @@ npm run start:dev
 
 ---
 
-<b>Desenvolvido por [Anthoni Campos](https://www.google.com/search?q=https://linkedin.com/in/anthonicampos)</b> - Engenheiro em formação e Desenvolvedor Backend.
+<b>Desenvolvido por [Anthoni Campos](https://www.linkedin.com/in/anthonicampos)</b> - Engenheiro em formação e Desenvolvedor Backend.
 
 ---
+
+## 📄 Licença
+
+Distribuído sob a licença [MIT](LICENSE).
